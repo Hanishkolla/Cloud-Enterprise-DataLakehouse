@@ -1,0 +1,5 @@
+-r requirements-m5-m8.txt
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
+confluent-kafka==2.16.2

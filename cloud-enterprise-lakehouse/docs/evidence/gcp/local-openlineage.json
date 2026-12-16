@@ -1,0 +1,25 @@
+{
+  "eventType": "COMPLETE",
+  "eventTime": "2026-12-16T11:30:31.726056Z",
+  "run": {
+    "runId": "f4f0a9ad-f5df-467f-8722-440ea81e633a"
+  },
+  "job": {
+    "namespace": "google-cloud-enterprise-lakehouse",
+    "name": "canonical-orders-migration"
+  },
+  "inputs": [
+    {
+      "namespace": "delta://local",
+      "name": "gold.fact_orders"
+    }
+  ],
+  "outputs": [
+    {
+      "namespace": "iceberg://local",
+      "name": "gold.fact_orders"
+    }
+  ],
+  "producer": "urn:google-cloud-enterprise-lakehouse:lineage",
+  "schemaURL": "https://openlineage.io/spec/1-0-5/OpenLineage.json#/definitions/RunEvent"
+}

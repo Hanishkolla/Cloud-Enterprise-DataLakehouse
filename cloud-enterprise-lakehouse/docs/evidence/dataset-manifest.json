@@ -1,0 +1,31 @@
+{
+  "dataset_name": "synthetic_ecommerce_demo",
+  "is_synthetic": true,
+  "seed": 42,
+  "generated_at_utc": "2026-12-16T10:44:02.517917+00:00",
+  "requested_orders": 10000,
+  "batch_size": 10000,
+  "record_counts": {
+    "customers": 2000,
+    "products": 100,
+    "orders": 10000,
+    "payments": 10000,
+    "inventory": 100,
+    "shipments": 8811,
+    "returns": 645,
+    "reviews": 2816
+  },
+  "total_records": 34472,
+  "generation_seconds": 1.848,
+  "files": {
+    "customers": "customers.csv",
+    "products": "products.csv",
+    "orders": "orders.csv",
+    "payments": "payments.csv",
+    "inventory": "inventory.csv",
+    "shipments": "shipments.csv",
+    "returns": "returns.csv",
+    "reviews": "reviews.csv"
+  },
+  "disclaimer": "Fictional synthetic data; not Amazon data or any real company's internal data."
+}

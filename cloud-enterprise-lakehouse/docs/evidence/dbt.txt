@@ -1,0 +1,12 @@
+10:46:03  3 of 7 PASS source_unique_gold_fact_deliveries_shipment_id ..................... [PASS in 0.08s]
+10:46:03  6 of 7 START sql view model analytics.daily_sales .............................. [RUN]
+10:46:03  5 of 7 OK created sql view model analytics.customer_sales ...................... [CREATE VIEW in 0.14s]
+10:46:03  7 of 7 START sql view model analytics.delivery_performance ..................... [RUN]
+10:46:03  6 of 7 OK created sql view model analytics.daily_sales ......................... [CREATE VIEW in 0.13s]
+10:46:03  7 of 7 OK created sql view model analytics.delivery_performance ................ [CREATE VIEW in 0.05s]
+10:46:03  
+10:46:03  Finished running 4 data tests, 3 view models in 0 hours 0 minutes and 0.48 seconds (0.48s).
+10:46:03  
+10:46:03  Completed successfully
+10:46:03  
+10:46:03  Done. PASS=7 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=7

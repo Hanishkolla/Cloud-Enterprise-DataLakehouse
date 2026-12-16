@@ -1,0 +1,12 @@
+{
+  "actual_local_adk_tool_call": true,
+  "vertex_embedding_sdk_contract_with_test_double": true,
+  "live_vertex": false,
+  "result": {
+    "mode": "offline_adk_tool_test",
+    "tools": [
+      "retrieve_evidence"
+    ],
+    "answer": "Evidence retrieved:\n[docs/GCP_RELEASE.md#6.1] - Source orders: **10,000**\n- Non-cancelled (booked) orders: **9,502**\n- Booked revenue: **INR 923,925,383.24**\n- Expected daily Spark groups: **900** (UTC day + currency)\n- Iceberg differences: **0**\n[docs/FINAL_MULTICLOUD_RELEASE.md#8.1] | Metric | Verified result |\n|---|---:|\n| Source records | 34,472 |\n| Total orders | 10,000 |\n| Booked orders (non-cancelled) | 9,502 |\n| Booked revenue (INR) | 923,925,383.24 |\n| Spark/dbt/PostgreSQL day/currency groups | 900 |\n[docs/GCP_MIGRATION.md#23.1] Use a dedicated environment (ADK may require newer web library dependencies than the FastAPI app):\n```powershell\npy -3.12 -m venv .adk\n.adk\\Scripts\\python.exe -m pip install -r requirements-adk.txt\n.adk\\Scripts\\python.exe -m gcp_ai.adk_agent \"How many booked orders and what revenue were reconciled?\"\n```\nThe offline run exercises Google ADK's actual agent runtime, read-only retrieval function and deterministic response model. It uses sparse TF-IDF vectors (not a hosted embedding model); source file/chunk references are returned. In a real Google Cloud project enable Vertex AI, configure ADC and set GOOGLE_GENAI_USE_VERTEXAI=true, GOOGLE_CLOUD_PROJECT and GOOGLE_CLOUD_LOCATION, choose an available Gemini model, and explicitly pass `--model YOUR_SUPPORTED_MODEL --confirm-vertex`. Optionally pass `--embedding-model YOUR_SUPPORTED_TEXT_EMBEDDING_MODEL` for bounded hybrid dense reranking (up to four allowlisted candidate chunks per tool call, maximum two tool calls and five model calls). Den"
+  }
+}

@@ -1,0 +1,11 @@
+<Task(BashOperator): generate>
+    <Task(BashOperator): kafka>
+        <Task(BashOperator): lakehouse>
+            <Task(BashOperator): reconcile>
+                <Task(BashOperator): spark>
+                    <Task(BashOperator): quality>
+                        <Task(BashOperator): warehouse>
+                            <Task(BashOperator): dbt>
+                                <Task(BashOperator): grants>
+                                    <Task(BashOperator): analytics>
+                                        <Task(BashOperator): acceptance>

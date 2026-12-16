@@ -1,0 +1,41 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: lakehouse-api
+spec:
+  template:
+    metadata:
+      annotations:
+        autoscaling.knative.dev/minScale: '0'
+        autoscaling.knative.dev/maxScale: '2'
+        run.googleapis.com/vpc-access-connector: REPLACE_CONNECTOR
+        run.googleapis.com/vpc-access-egress: private-ranges-only
+    spec:
+      serviceAccountName: REPLACE_RUNTIME_SERVICE_ACCOUNT
+      containers:
+        - image: REPLACE_ARTIFACT_REGISTRY_IMAGE_URI
+          ports:
+            - containerPort: 8000
+          env:
+            - name: APP_ENV
+              value: cloud
+            - name: COPILOT_DSN
+              valueFrom:
+                secretKeyRef:
+                  name: REPLACE_READER_DSN_SECRET_NAME
+                  key: latest
+            - name: PORTFOLIO_ENGINEER_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: REPLACE_ENGINEER_TOKEN_SECRET_NAME
+                  key: latest
+          resources:
+            limits:
+              cpu: '1'
+              memory: 512Mi
+          startupProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            periodSeconds: 5
+            failureThreshold: 12

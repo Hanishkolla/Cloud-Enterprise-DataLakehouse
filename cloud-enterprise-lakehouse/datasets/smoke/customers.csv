@@ -1,0 +1,251 @@
+customer_id,full_name,email,phone,city,state,signup_date,customer_segment,is_active
+C000000001,Allison Hill,customer1@example.test,+916107420369,Bengaluru,Karnataka,2022-07-18,NEW,true
+C000000002,Noah Rhodes,customer2@example.test,+918906402157,Bengaluru,Karnataka,2024-01-22,NEW,true
+C000000003,Angie Henderson,customer3@example.test,+916127978094,Hyderabad,Telangana,2021-07-11,NEW,true
+C000000004,Daniel Wagner,customer4@example.test,+916113971123,Kochi,Kerala,2024-02-24,NEW,true
+C000000005,Cristian Santos,customer5@example.test,+917801823908,Vijayawada,Andhra Pradesh,2022-03-28,REGULAR,true
+C000000006,Connie Lawrence,customer6@example.test,+919259052811,Hyderabad,Telangana,2021-11-23,PREMIUM,true
+C000000007,Abigail Shaffer,customer7@example.test,+916667779376,Pune,Maharashtra,2022-03-17,REGULAR,true
+C000000008,Gina Moore,customer8@example.test,+916415393687,Kolkata,West Bengal,2023-01-06,REGULAR,true
+C000000009,Gabrielle Davis,customer9@example.test,+919134174160,Hyderabad,Telangana,2023-07-30,PREMIUM,true
+C000000010,Ryan Munoz,customer10@example.test,+916338444264,Kolkata,West Bengal,2024-02-05,REGULAR,true
+C000000011,Monica Herrera,customer11@example.test,+919802986287,Kochi,Kerala,2023-01-11,PREMIUM,true
+C000000012,Jamie Arnold,customer12@example.test,+916196814233,Bengaluru,Karnataka,2024-09-16,NEW,true
+C000000013,Lisa Hensley,customer13@example.test,+919673561638,Bengaluru,Karnataka,2022-04-22,NEW,true
+C000000014,Michele Williams,customer14@example.test,+918730243887,Visakhapatnam,Andhra Pradesh,2023-01-18,NEW,true
+C000000015,Dylan Miller,customer15@example.test,+918878380452,Mumbai,Maharashtra,2022-07-01,PREMIUM,true
+C000000016,Brian Ramirez,customer16@example.test,+918616197747,Bengaluru,Karnataka,2024-07-24,NEW,true
+C000000017,Holly Wood,customer17@example.test,+916701808367,Mumbai,Maharashtra,2023-08-05,REGULAR,true
+C000000018,Derek Zuniga,customer18@example.test,+916943239974,Vijayawada,Andhra Pradesh,2024-11-03,REGULAR,true
+C000000019,Lisa Jackson,customer19@example.test,+916983753977,Hyderabad,Telangana,2021-03-07,REGULAR,true
+C000000020,Carla Gray,customer20@example.test,+916906164396,Bengaluru,Karnataka,2024-03-07,PREMIUM,true
+C000000021,Margaret Hawkins DDS,customer21@example.test,+917699226064,Visakhapatnam,Andhra Pradesh,2024-08-09,REGULAR,true
+C000000022,Patty Perez,customer22@example.test,+917059257080,Chennai,Tamil Nadu,2024-02-24,PREMIUM,true
+C000000023,Ethan Adams,customer23@example.test,+917840109255,Kochi,Kerala,2024-04-10,REGULAR,true
+C000000024,Tommy Walter,customer24@example.test,+918188398760,Chennai,Tamil Nadu,2023-10-08,NEW,true
+C000000025,Matthew Foster,customer25@example.test,+916656448479,Bengaluru,Karnataka,2024-07-09,NEW,true
+C000000026,Judy Baker,customer26@example.test,+918561557300,Kolkata,West Bengal,2021-05-11,REGULAR,true
+C000000027,Justin Baker,customer27@example.test,+918272528809,Visakhapatnam,Andhra Pradesh,2022-05-30,PREMIUM,true
+C000000028,Stephanie Ross,customer28@example.test,+918921794983,Hyderabad,Telangana,2025-01-16,NEW,true
+C000000029,Zachary Hicks,customer29@example.test,+919224995600,Vijayawada,Andhra Pradesh,2022-07-01,PREMIUM,true
+C000000030,Anthony Rodriguez,customer30@example.test,+917867302554,Pune,Maharashtra,2021-11-20,REGULAR,true
+C000000031,Rebecca Henderson,customer31@example.test,+918150000991,Pune,Maharashtra,2022-01-01,PREMIUM,true
+C000000032,James Ferrell,customer32@example.test,+919614942327,Pune,Maharashtra,2024-08-01,PREMIUM,true
+C000000033,Tricia Valencia,customer33@example.test,+917605947756,Chennai,Tamil Nadu,2021-11-27,PREMIUM,false
+C000000034,Nathan Maldonado,customer34@example.test,+919944899549,Vijayawada,Andhra Pradesh,2021-01-02,PREMIUM,true
+C000000035,Debra Davidson,customer35@example.test,+916480468219,Hyderabad,Telangana,2023-01-14,REGULAR,true
+C000000036,Jeffrey Chavez,customer36@example.test,+919771022520,Mumbai,Maharashtra,2024-03-07,NEW,true
+C000000037,Sherri Baker,customer37@example.test,+919504793184,Visakhapatnam,Andhra Pradesh,2021-05-22,PREMIUM,true
+C000000038,Cassandra Gaines,customer38@example.test,+918833608204,Chennai,Tamil Nadu,2023-09-01,PREMIUM,true
+C000000039,Elizabeth Fowler,customer39@example.test,+919747071386,Vijayawada,Andhra Pradesh,2024-05-27,REGULAR,false
+C000000040,Brittany Farmer,customer40@example.test,+919243839315,Vijayawada,Andhra Pradesh,2025-02-03,PREMIUM,true
+C000000041,Paula Moreno,customer41@example.test,+917713658874,Pune,Maharashtra,2024-10-07,PREMIUM,true
+C000000042,Fred Smith,customer42@example.test,+917939118223,Vijayawada,Andhra Pradesh,2021-09-05,NEW,true
+C000000043,Sherry Decker,customer43@example.test,+916090341465,Delhi,Delhi,2024-04-19,PREMIUM,true
+C000000044,Anthony Humphrey,customer44@example.test,+916030884438,Mumbai,Maharashtra,2021-05-26,PREMIUM,true
+C000000045,Angelica Tucker,customer45@example.test,+916289482182,Mumbai,Maharashtra,2021-03-06,REGULAR,true
+C000000046,Philip Cannon,customer46@example.test,+917196050747,Mumbai,Maharashtra,2024-10-02,REGULAR,true
+C000000047,John Pierce,customer47@example.test,+919106775595,Chennai,Tamil Nadu,2024-03-15,PREMIUM,true
+C000000048,Shane Henderson,customer48@example.test,+919468173213,Visakhapatnam,Andhra Pradesh,2023-04-14,NEW,true
+C000000049,Joshua Blair,customer49@example.test,+917521696479,Kolkata,West Bengal,2023-05-18,REGULAR,true
+C000000050,Eric Carney,customer50@example.test,+918892078691,Hyderabad,Telangana,2024-08-31,PREMIUM,true
+C000000051,Jessica Holmes,customer51@example.test,+919127653547,Kolkata,West Bengal,2022-11-26,NEW,true
+C000000052,Danny Morgan,customer52@example.test,+918303329764,Mumbai,Maharashtra,2023-07-08,NEW,true
+C000000053,Crystal Robinson,customer53@example.test,+917986972437,Pune,Maharashtra,2022-05-27,NEW,true
+C000000054,Mark Perez,customer54@example.test,+916420514789,Vijayawada,Andhra Pradesh,2021-04-14,PREMIUM,false
+C000000055,Shannon Jones,customer55@example.test,+916400560567,Hyderabad,Telangana,2022-04-30,NEW,true
+C000000056,Michael Lewis,customer56@example.test,+916918037633,Visakhapatnam,Andhra Pradesh,2023-04-02,NEW,true
+C000000057,Timothy Duncan,customer57@example.test,+917676848676,Hyderabad,Telangana,2022-06-28,REGULAR,true
+C000000058,Richard Aguirre,customer58@example.test,+918842715617,Vijayawada,Andhra Pradesh,2025-01-11,REGULAR,true
+C000000059,Brent Jordan,customer59@example.test,+916935018220,Pune,Maharashtra,2021-04-30,PREMIUM,true
+C000000060,John Daniel,customer60@example.test,+919212530587,Hyderabad,Telangana,2022-10-05,NEW,true
+C000000061,Victoria Garcia,customer61@example.test,+918159725924,Visakhapatnam,Andhra Pradesh,2023-12-24,NEW,true
+C000000062,Gerald Hensley,customer62@example.test,+916344076115,Vijayawada,Andhra Pradesh,2022-01-16,NEW,true
+C000000063,Connor West,customer63@example.test,+917734202799,Mumbai,Maharashtra,2021-09-03,PREMIUM,true
+C000000064,Donald Wright,customer64@example.test,+916170689150,Kochi,Kerala,2024-06-22,NEW,true
+C000000065,Jessica Callahan,customer65@example.test,+918427631155,Kochi,Kerala,2023-12-07,REGULAR,true
+C000000066,Amber Kidd,customer66@example.test,+918876451163,Mumbai,Maharashtra,2025-01-06,REGULAR,true
+C000000067,Tracy House,customer67@example.test,+916562117925,Kolkata,West Bengal,2024-10-07,PREMIUM,true
+C000000068,Carol Tucker,customer68@example.test,+919990103355,Delhi,Delhi,2021-05-29,NEW,true
+C000000069,James Brown,customer69@example.test,+916429416213,Kochi,Kerala,2021-05-31,PREMIUM,true
+C000000070,William Baker,customer70@example.test,+916568896616,Pune,Maharashtra,2022-12-16,NEW,true
+C000000071,Jordan Henderson,customer71@example.test,+917224011538,Delhi,Delhi,2021-11-20,REGULAR,true
+C000000072,Whitney Peters,customer72@example.test,+918627135980,Pune,Maharashtra,2024-09-01,PREMIUM,true
+C000000073,Brittney Phillips,customer73@example.test,+917285821930,Vijayawada,Andhra Pradesh,2024-09-20,NEW,true
+C000000074,Lauren Daniels,customer74@example.test,+917135872495,Chennai,Tamil Nadu,2021-08-25,NEW,true
+C000000075,Amy Silva,customer75@example.test,+917169726681,Chennai,Tamil Nadu,2022-08-01,PREMIUM,true
+C000000076,Sarah Moore,customer76@example.test,+916874443787,Delhi,Delhi,2024-11-08,PREMIUM,true
+C000000077,Angela Lopez,customer77@example.test,+918098228320,Vijayawada,Andhra Pradesh,2022-05-30,NEW,true
+C000000078,Megan Young,customer78@example.test,+919562022940,Kolkata,West Bengal,2022-07-21,NEW,true
+C000000079,Steve Sanchez,customer79@example.test,+918736381108,Chennai,Tamil Nadu,2022-06-21,NEW,true
+C000000080,Lisa Barnes,customer80@example.test,+919030818620,Vijayawada,Andhra Pradesh,2023-05-26,PREMIUM,true
+C000000081,Kelly Donovan,customer81@example.test,+919792913072,Bengaluru,Karnataka,2024-11-16,NEW,true
+C000000082,Mike Allen,customer82@example.test,+918501859536,Delhi,Delhi,2024-02-06,NEW,true
+C000000083,Michael Evans,customer83@example.test,+917323959527,Hyderabad,Telangana,2023-01-17,NEW,true
+C000000084,Paul Jones,customer84@example.test,+918929454134,Mumbai,Maharashtra,2022-05-27,PREMIUM,true
+C000000085,Zachary Ferrell,customer85@example.test,+919797329628,Vijayawada,Andhra Pradesh,2023-04-13,PREMIUM,true
+C000000086,Daniel Baker,customer86@example.test,+919713453204,Mumbai,Maharashtra,2021-11-29,NEW,true
+C000000087,Shirley Suarez,customer87@example.test,+916770348179,Hyderabad,Telangana,2022-11-12,REGULAR,true
+C000000088,Christopher Bass,customer88@example.test,+917145921803,Mumbai,Maharashtra,2021-11-23,PREMIUM,true
+C000000089,Lisa Archer,customer89@example.test,+919687629943,Hyderabad,Telangana,2023-08-22,NEW,true
+C000000090,Aimee Montoya,customer90@example.test,+917501771491,Visakhapatnam,Andhra Pradesh,2022-09-18,NEW,true
+C000000091,Matthew Mcmillan,customer91@example.test,+917711398352,Mumbai,Maharashtra,2022-11-04,REGULAR,true
+C000000092,Brian Rodriguez,customer92@example.test,+917508161137,Pune,Maharashtra,2024-08-06,PREMIUM,true
+C000000093,Denise Jacobs,customer93@example.test,+917422277848,Vijayawada,Andhra Pradesh,2021-02-26,NEW,true
+C000000094,Christina Walters,customer94@example.test,+916766942939,Pune,Maharashtra,2024-04-04,REGULAR,true
+C000000095,John Whitehead,customer95@example.test,+917866437132,Kochi,Kerala,2022-12-09,PREMIUM,true
+C000000096,Anna Henderson,customer96@example.test,+918603647189,Kolkata,West Bengal,2023-11-14,NEW,true
+C000000097,Aaron Wise,customer97@example.test,+916816382125,Kochi,Kerala,2022-06-06,NEW,true
+C000000098,Deborah Figueroa,customer98@example.test,+918233040884,Hyderabad,Telangana,2024-01-08,PREMIUM,true
+C000000099,Jessica Smith,customer99@example.test,+917564319318,Mumbai,Maharashtra,2023-06-03,NEW,true
+C000000100,Stephen Mckee,customer100@example.test,+918676432103,Delhi,Delhi,2022-10-05,PREMIUM,true
+C000000101,Sandra Aguilar,customer101@example.test,+918178074590,Pune,Maharashtra,2022-09-26,PREMIUM,true
+C000000102,Cameron Parker,customer102@example.test,+918994487334,Kolkata,West Bengal,2022-08-29,PREMIUM,true
+C000000103,Rebecca Valencia,customer103@example.test,+918855850145,Kolkata,West Bengal,2023-02-16,PREMIUM,true
+C000000104,Christine Wright,customer104@example.test,+918643616431,Chennai,Tamil Nadu,2024-03-11,REGULAR,true
+C000000105,Richard Henson,customer105@example.test,+917305132983,Hyderabad,Telangana,2022-08-11,NEW,true
+C000000106,Marc Moore,customer106@example.test,+918605591588,Kochi,Kerala,2024-09-02,REGULAR,true
+C000000107,Sharon Cherry,customer107@example.test,+918901796894,Visakhapatnam,Andhra Pradesh,2022-03-14,PREMIUM,true
+C000000108,Sierra Johnson,customer108@example.test,+918829742424,Chennai,Tamil Nadu,2021-06-23,REGULAR,true
+C000000109,Evelyn Galvan,customer109@example.test,+917439622619,Kochi,Kerala,2021-07-11,NEW,true
+C000000110,Sharon Cochran,customer110@example.test,+919464161270,Mumbai,Maharashtra,2022-02-12,NEW,true
+C000000111,Richard Rodriguez,customer111@example.test,+918040695043,Mumbai,Maharashtra,2024-06-05,NEW,true
+C000000112,Shannon Walker,customer112@example.test,+916835092972,Kochi,Kerala,2025-01-11,PREMIUM,true
+C000000113,Julia Torres,customer113@example.test,+917047905204,Kolkata,West Bengal,2021-10-30,PREMIUM,true
+C000000114,Crystal Johnson,customer114@example.test,+919343290201,Bengaluru,Karnataka,2023-05-21,NEW,true
+C000000115,Garrett Lin,customer115@example.test,+917995226582,Vijayawada,Andhra Pradesh,2021-04-13,PREMIUM,true
+C000000116,Diana May,customer116@example.test,+917960488639,Bengaluru,Karnataka,2021-10-01,REGULAR,true
+C000000117,William Herrera,customer117@example.test,+918557448229,Vijayawada,Andhra Pradesh,2022-10-12,REGULAR,true
+C000000118,Ashley Waller,customer118@example.test,+917832837596,Vijayawada,Andhra Pradesh,2024-01-28,REGULAR,true
+C000000119,Victor Baker,customer119@example.test,+917933034905,Visakhapatnam,Andhra Pradesh,2022-06-15,NEW,true
+C000000120,Jeffrey Chandler,customer120@example.test,+919289144721,Pune,Maharashtra,2023-12-04,REGULAR,true
+C000000121,Larry Dixon,customer121@example.test,+917889238423,Pune,Maharashtra,2021-06-08,PREMIUM,true
+C000000122,Kenneth Scott,customer122@example.test,+917442454200,Pune,Maharashtra,2022-10-17,PREMIUM,true
+C000000123,April Frost,customer123@example.test,+916993260504,Chennai,Tamil Nadu,2023-02-24,PREMIUM,true
+C000000124,Michelle Harmon,customer124@example.test,+916275860817,Mumbai,Maharashtra,2023-04-30,REGULAR,true
+C000000125,Helen Jones,customer125@example.test,+917785736751,Visakhapatnam,Andhra Pradesh,2021-05-08,NEW,true
+C000000126,Erin Edwards,customer126@example.test,+919886251649,Kolkata,West Bengal,2024-04-11,PREMIUM,true
+C000000127,Michelle Evans,customer127@example.test,+917633724084,Kochi,Kerala,2023-09-04,NEW,true
+C000000128,Jason Powell,customer128@example.test,+919236151037,Pune,Maharashtra,2023-03-10,REGULAR,true
+C000000129,Cameron Fisher,customer129@example.test,+919435407619,Vijayawada,Andhra Pradesh,2024-05-20,NEW,true
+C000000130,Megan Orr,customer130@example.test,+917871901278,Pune,Maharashtra,2023-09-22,NEW,true
+C000000131,Elizabeth Kelley,customer131@example.test,+919110335359,Kolkata,West Bengal,2021-12-05,REGULAR,true
+C000000132,Dustin Jordan,customer132@example.test,+918294043548,Kochi,Kerala,2021-02-25,REGULAR,true
+C000000133,Mary Marshall,customer133@example.test,+916360551585,Hyderabad,Telangana,2024-08-09,REGULAR,true
+C000000134,Daniel Kennedy,customer134@example.test,+916780520225,Visakhapatnam,Andhra Pradesh,2021-04-13,REGULAR,true
+C000000135,Rebecca Jackson,customer135@example.test,+917952918745,Mumbai,Maharashtra,2022-11-01,REGULAR,true
+C000000136,Jose Schultz,customer136@example.test,+917195103064,Kolkata,West Bengal,2023-05-14,REGULAR,true
+C000000137,Robert Potter,customer137@example.test,+916083250566,Visakhapatnam,Andhra Pradesh,2024-01-10,NEW,false
+C000000138,Courtney Gonzalez,customer138@example.test,+916963026855,Delhi,Delhi,2024-08-24,NEW,true
+C000000139,David Alvarez,customer139@example.test,+919239406957,Hyderabad,Telangana,2021-03-05,NEW,true
+C000000140,Angel Perry,customer140@example.test,+918668616333,Hyderabad,Telangana,2021-11-09,NEW,true
+C000000141,Cheyenne Horton,customer141@example.test,+918422230882,Bengaluru,Karnataka,2022-03-23,REGULAR,true
+C000000142,David Douglas Jr.,customer142@example.test,+916720648887,Delhi,Delhi,2024-05-25,PREMIUM,false
+C000000143,Patricia Rodriguez,customer143@example.test,+919340590688,Bengaluru,Karnataka,2021-12-02,REGULAR,true
+C000000144,Christopher Rubio,customer144@example.test,+919989540022,Hyderabad,Telangana,2022-10-01,PREMIUM,true
+C000000145,Amber Wright,customer145@example.test,+917703617827,Kolkata,West Bengal,2025-01-04,NEW,true
+C000000146,Joyce Solis,customer146@example.test,+916437662764,Mumbai,Maharashtra,2024-11-28,REGULAR,true
+C000000147,Victoria Larson,customer147@example.test,+919459716271,Kochi,Kerala,2021-09-05,PREMIUM,true
+C000000148,Stephanie Salazar,customer148@example.test,+918288123416,Delhi,Delhi,2023-05-28,PREMIUM,true
+C000000149,Kathy Rivas,customer149@example.test,+918781177100,Vijayawada,Andhra Pradesh,2022-11-30,NEW,true
+C000000150,Stephanie Manning,customer150@example.test,+916453285987,Visakhapatnam,Andhra Pradesh,2023-06-07,REGULAR,true
+C000000151,David Wright,customer151@example.test,+919037867512,Visakhapatnam,Andhra Pradesh,2021-11-10,REGULAR,true
+C000000152,Pamela Boyd,customer152@example.test,+918793693337,Vijayawada,Andhra Pradesh,2022-07-08,PREMIUM,true
+C000000153,Denise Jones,customer153@example.test,+919327059683,Vijayawada,Andhra Pradesh,2023-09-18,REGULAR,true
+C000000154,Devon Flores,customer154@example.test,+917152750071,Kochi,Kerala,2022-10-23,NEW,true
+C000000155,Brenda Hall,customer155@example.test,+917197987692,Bengaluru,Karnataka,2023-07-13,NEW,true
+C000000156,Michelle Brown,customer156@example.test,+918621354709,Kochi,Kerala,2024-09-30,REGULAR,true
+C000000157,Joshua Perry,customer157@example.test,+919654814605,Visakhapatnam,Andhra Pradesh,2022-10-28,NEW,true
+C000000158,Jason Stein,customer158@example.test,+919426663902,Delhi,Delhi,2022-06-14,REGULAR,true
+C000000159,Melissa Gates,customer159@example.test,+919011561274,Kochi,Kerala,2022-07-20,PREMIUM,true
+C000000160,Jamie Smith,customer160@example.test,+916367704871,Mumbai,Maharashtra,2022-05-10,PREMIUM,true
+C000000161,Paul Castaneda,customer161@example.test,+919256292393,Vijayawada,Andhra Pradesh,2022-05-08,PREMIUM,true
+C000000162,Jennifer Adkins,customer162@example.test,+917924895021,Visakhapatnam,Andhra Pradesh,2021-02-05,NEW,true
+C000000163,Lindsey Walker,customer163@example.test,+918971203213,Kolkata,West Bengal,2022-05-14,REGULAR,true
+C000000164,Jeffrey Johnson,customer164@example.test,+918032638323,Delhi,Delhi,2024-02-08,PREMIUM,true
+C000000165,Michael Powell,customer165@example.test,+917420737819,Vijayawada,Andhra Pradesh,2022-12-22,PREMIUM,true
+C000000166,John Anderson,customer166@example.test,+917079770569,Pune,Maharashtra,2022-04-18,NEW,true
+C000000167,Alyssa Long,customer167@example.test,+916513483708,Delhi,Delhi,2024-01-03,PREMIUM,true
+C000000168,Alyssa Day,customer168@example.test,+919172282824,Mumbai,Maharashtra,2023-09-19,REGULAR,true
+C000000169,Joel Williams,customer169@example.test,+918563196714,Vijayawada,Andhra Pradesh,2022-08-03,NEW,true
+C000000170,Daniel Murphy,customer170@example.test,+916977032766,Pune,Maharashtra,2023-01-10,NEW,true
+C000000171,Jamie Walton,customer171@example.test,+916543669676,Vijayawada,Andhra Pradesh,2022-07-16,NEW,false
+C000000172,Darlene Miller,customer172@example.test,+917254717325,Vijayawada,Andhra Pradesh,2024-11-29,NEW,true
+C000000173,Joshua Cooke,customer173@example.test,+916440610570,Visakhapatnam,Andhra Pradesh,2021-01-26,PREMIUM,true
+C000000174,Matthew Harrington,customer174@example.test,+917891799103,Visakhapatnam,Andhra Pradesh,2022-11-29,NEW,false
+C000000175,Nicole Herring,customer175@example.test,+919701071948,Pune,Maharashtra,2023-09-06,NEW,true
+C000000176,Alex Hernandez,customer176@example.test,+918112035409,Kolkata,West Bengal,2021-06-01,PREMIUM,true
+C000000177,Michael Elliott,customer177@example.test,+916651662547,Hyderabad,Telangana,2021-11-02,PREMIUM,true
+C000000178,Michael Wang,customer178@example.test,+917065972034,Bengaluru,Karnataka,2021-08-31,PREMIUM,true
+C000000179,Lawrence Adkins,customer179@example.test,+918560345306,Kochi,Kerala,2024-06-20,NEW,true
+C000000180,Robert Oconnell,customer180@example.test,+917934944879,Kolkata,West Bengal,2023-06-26,REGULAR,true
+C000000181,Alexander Collins,customer181@example.test,+917311598149,Kolkata,West Bengal,2024-03-10,PREMIUM,true
+C000000182,Tina Sanders,customer182@example.test,+919275930923,Bengaluru,Karnataka,2022-03-02,PREMIUM,true
+C000000183,Angela Vaughn,customer183@example.test,+916674555072,Bengaluru,Karnataka,2022-05-07,NEW,true
+C000000184,Ashley Barton,customer184@example.test,+916011492154,Chennai,Tamil Nadu,2023-04-17,REGULAR,true
+C000000185,Lindsay Martinez,customer185@example.test,+917250949136,Visakhapatnam,Andhra Pradesh,2021-03-08,NEW,true
+C000000186,Dr. Hannah Patterson,customer186@example.test,+919019308557,Pune,Maharashtra,2023-07-19,NEW,true
+C000000187,Jonathan Peterson,customer187@example.test,+919383695608,Pune,Maharashtra,2024-07-04,PREMIUM,true
+C000000188,Samantha Garcia,customer188@example.test,+917825957977,Mumbai,Maharashtra,2021-08-24,PREMIUM,true
+C000000189,Madison Poole,customer189@example.test,+919901597465,Chennai,Tamil Nadu,2022-06-29,NEW,true
+C000000190,Jessica Gross,customer190@example.test,+919404313767,Chennai,Tamil Nadu,2022-09-22,PREMIUM,true
+C000000191,Debra Morton,customer191@example.test,+919956491798,Kochi,Kerala,2022-08-15,REGULAR,true
+C000000192,Karen Graham,customer192@example.test,+919005333281,Pune,Maharashtra,2023-04-05,REGULAR,true
+C000000193,Debra Christian,customer193@example.test,+917880160025,Visakhapatnam,Andhra Pradesh,2021-06-14,PREMIUM,true
+C000000194,Angelica Keith,customer194@example.test,+919154799197,Kolkata,West Bengal,2022-10-23,PREMIUM,true
+C000000195,John Bishop,customer195@example.test,+916983222878,Bengaluru,Karnataka,2024-10-12,PREMIUM,true
+C000000196,Allen Rosales,customer196@example.test,+919284620817,Hyderabad,Telangana,2024-10-08,REGULAR,true
+C000000197,Daniel Salinas,customer197@example.test,+918020785643,Chennai,Tamil Nadu,2023-11-29,PREMIUM,true
+C000000198,Spencer Haynes,customer198@example.test,+916779489931,Pune,Maharashtra,2024-04-13,REGULAR,true
+C000000199,Adam Vaughan,customer199@example.test,+916391883149,Visakhapatnam,Andhra Pradesh,2023-08-21,REGULAR,true
+C000000200,Nathan Freeman,customer200@example.test,+918878201524,Delhi,Delhi,2021-08-03,NEW,true
+C000000201,Melissa Brewer,customer201@example.test,+917237886015,Visakhapatnam,Andhra Pradesh,2024-09-18,REGULAR,true
+C000000202,Ricky Davis II,customer202@example.test,+916157612991,Vijayawada,Andhra Pradesh,2023-07-21,NEW,true
+C000000203,Elizabeth Perkins,customer203@example.test,+916497879474,Delhi,Delhi,2023-04-08,PREMIUM,true
+C000000204,Joseph Coleman,customer204@example.test,+918824629834,Hyderabad,Telangana,2024-01-17,REGULAR,true
+C000000205,Erin Warner,customer205@example.test,+918226680251,Mumbai,Maharashtra,2023-01-11,PREMIUM,true
+C000000206,David Martinez,customer206@example.test,+919264134512,Visakhapatnam,Andhra Pradesh,2021-04-16,NEW,true
+C000000207,Bryan Herrera,customer207@example.test,+919984324182,Chennai,Tamil Nadu,2022-08-13,REGULAR,true
+C000000208,Cathy Robinson,customer208@example.test,+916521521078,Visakhapatnam,Andhra Pradesh,2021-03-01,PREMIUM,true
+C000000209,Dr. William Warren,customer209@example.test,+919048494026,Mumbai,Maharashtra,2021-11-21,REGULAR,true
+C000000210,Brian Lee,customer210@example.test,+917752306681,Vijayawada,Andhra Pradesh,2021-07-10,NEW,false
+C000000211,Christopher Smith,customer211@example.test,+917981903597,Bengaluru,Karnataka,2021-08-29,PREMIUM,true
+C000000212,Denise Mccann,customer212@example.test,+919077787850,Visakhapatnam,Andhra Pradesh,2022-08-21,PREMIUM,true
+C000000213,Melissa Martinez,customer213@example.test,+919585112032,Kolkata,West Bengal,2023-09-16,REGULAR,true
+C000000214,Katherine Salas,customer214@example.test,+916621232513,Vijayawada,Andhra Pradesh,2023-02-25,NEW,true
+C000000215,Julie Alexander,customer215@example.test,+919205302077,Vijayawada,Andhra Pradesh,2021-10-07,NEW,true
+C000000216,Anthony Everett,customer216@example.test,+917459753033,Kolkata,West Bengal,2023-11-06,REGULAR,true
+C000000217,Rodney Morales,customer217@example.test,+919118365242,Pune,Maharashtra,2022-09-04,PREMIUM,true
+C000000218,Mark Brown,customer218@example.test,+919716265973,Visakhapatnam,Andhra Pradesh,2021-11-01,REGULAR,true
+C000000219,Justin Torres,customer219@example.test,+917427818730,Delhi,Delhi,2024-02-05,PREMIUM,true
+C000000220,Bailey Duran DDS,customer220@example.test,+919734910807,Delhi,Delhi,2022-01-22,PREMIUM,true
+C000000221,Courtney Mills,customer221@example.test,+917003143045,Kolkata,West Bengal,2023-04-22,NEW,true
+C000000222,Jeremy Dalton,customer222@example.test,+919028930672,Visakhapatnam,Andhra Pradesh,2023-02-20,REGULAR,false
+C000000223,Elizabeth Oliver DDS,customer223@example.test,+918127420335,Chennai,Tamil Nadu,2021-03-17,NEW,true
+C000000224,Theresa Clark,customer224@example.test,+917425906387,Kochi,Kerala,2021-07-25,REGULAR,true
+C000000225,Matthew Moore,customer225@example.test,+916065917432,Visakhapatnam,Andhra Pradesh,2025-01-19,NEW,true
+C000000226,Benjamin Smith,customer226@example.test,+916321384892,Chennai,Tamil Nadu,2023-08-20,REGULAR,true
+C000000227,Kirk Carter,customer227@example.test,+918791027186,Kolkata,West Bengal,2021-06-14,REGULAR,true
+C000000228,Michael Warner,customer228@example.test,+917632127923,Vijayawada,Andhra Pradesh,2022-10-11,PREMIUM,true
+C000000229,Michael Bradshaw,customer229@example.test,+919746856528,Visakhapatnam,Andhra Pradesh,2024-01-14,NEW,true
+C000000230,Lori Guerrero,customer230@example.test,+918710815922,Mumbai,Maharashtra,2024-11-02,REGULAR,false
+C000000231,Jessica Stephens,customer231@example.test,+917863893256,Bengaluru,Karnataka,2021-07-21,PREMIUM,true
+C000000232,Susan Serrano,customer232@example.test,+917905584866,Bengaluru,Karnataka,2021-12-07,PREMIUM,true
+C000000233,Christopher Parker,customer233@example.test,+916197529702,Hyderabad,Telangana,2022-10-27,NEW,true
+C000000234,Laura Roberts,customer234@example.test,+917849785671,Delhi,Delhi,2021-10-26,NEW,true
+C000000235,Michael Lyons,customer235@example.test,+918928310291,Kochi,Kerala,2022-01-04,NEW,true
+C000000236,Kathryn Snyder,customer236@example.test,+919740227599,Kochi,Kerala,2023-02-23,PREMIUM,true
+C000000237,Andrew Reynolds,customer237@example.test,+919920570781,Visakhapatnam,Andhra Pradesh,2024-04-09,NEW,true
+C000000238,David Davis,customer238@example.test,+917973840257,Pune,Maharashtra,2022-06-07,PREMIUM,true
+C000000239,Sara Johnston,customer239@example.test,+919870665004,Visakhapatnam,Andhra Pradesh,2022-08-13,PREMIUM,true
+C000000240,Yvonne Chambers,customer240@example.test,+917897214963,Bengaluru,Karnataka,2022-12-09,PREMIUM,true
+C000000241,Andrew Avila,customer241@example.test,+918964873967,Kolkata,West Bengal,2022-05-28,REGULAR,true
+C000000242,Matthew Moon,customer242@example.test,+917652244897,Mumbai,Maharashtra,2023-09-17,NEW,true
+C000000243,Kevin Walters,customer243@example.test,+917541717841,Kochi,Kerala,2024-03-23,REGULAR,false
+C000000244,Brandon Bailey MD,customer244@example.test,+916094229853,Pune,Maharashtra,2024-09-10,REGULAR,true
+C000000245,Shannon Rivera,customer245@example.test,+919715436184,Kochi,Kerala,2024-11-05,PREMIUM,false
+C000000246,Donna Landry,customer246@example.test,+919200490039,Kochi,Kerala,2023-10-15,REGULAR,true
+C000000247,Krista Gibson,customer247@example.test,+918607324296,Mumbai,Maharashtra,2022-12-23,NEW,true
+C000000248,Frank Cordova,customer248@example.test,+917076433900,Kochi,Kerala,2024-10-20,PREMIUM,true
+C000000249,Jose Travis,customer249@example.test,+918698305085,Chennai,Tamil Nadu,2021-07-18,PREMIUM,true
+C000000250,Kimberly Gutierrez,customer250@example.test,+919387056244,Pune,Maharashtra,2023-06-22,NEW,true

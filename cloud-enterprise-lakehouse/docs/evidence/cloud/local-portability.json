@@ -1,0 +1,33 @@
+{
+  "scope": "Actual local Delta to Parquet export, filesystem transfer, checksum verification and DuckDB reconciliation. Cloud SDK calls are unit-tested, not live cloud requests.",
+  "sdk_versions": {
+    "boto3": "1.45.1",
+    "azure-identity": "1.27.1",
+    "azure-storage-blob": "12.31.1",
+    "google-cloud-storage": "3.18.1",
+    "google-cloud-bigquery": "3.47.2"
+  },
+  "tables": {
+    "dim_date": 4018,
+    "dim_location": 11,
+    "dim_customers": 2001,
+    "dim_products": 101,
+    "fact_orders": 10000,
+    "fact_payments": 10000,
+    "fact_deliveries": 8811,
+    "fact_returns": 645
+  },
+  "booked_summary": [
+    {
+      "currency": "INR",
+      "orders": 9502,
+      "booked_revenue": "923925383.24"
+    }
+  ],
+  "transfer": {
+    "prefix": "lakehouse-snapshots/27eef95a453540b1a13dc87028796d35",
+    "files_verified": 9,
+    "bytes_verified": 1879199
+  },
+  "matches_previous_postgresql_spark_dbt": true
+}

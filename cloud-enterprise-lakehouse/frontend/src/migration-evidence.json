@@ -1,0 +1,78 @@
+{
+  "migration": {
+    "scope": "Three actual SQLite-to-Parquet fixture migrations; vendor connectors require live accounts.",
+    "sources": {
+      "databricks": {
+        "source": "local synthetic SQLite fixture simulating canonical vendor export",
+        "rows": 10000,
+        "booked_summary": [
+          {
+            "currency": "INR",
+            "orders": 9502,
+            "revenue": "923925383.24"
+          }
+        ],
+        "local_reconciled": true
+      },
+      "snowflake": {
+        "source": "local synthetic SQLite fixture simulating canonical vendor export",
+        "rows": 10000,
+        "booked_summary": [
+          {
+            "currency": "INR",
+            "orders": 9502,
+            "revenue": "923925383.24"
+          }
+        ],
+        "local_reconciled": true
+      },
+      "oracle": {
+        "source": "local synthetic SQLite fixture simulating canonical vendor export",
+        "rows": 10000,
+        "booked_summary": [
+          {
+            "currency": "INR",
+            "orders": 9502,
+            "revenue": "923925383.24"
+          }
+        ],
+        "local_reconciled": true
+      }
+    },
+    "all_match": true
+  },
+  "iceberg": {
+    "delta_version": 0,
+    "iceberg_snapshot_id": 9164325843386196249,
+    "partition_spec": "[\n  1000: order_month: month(6)\n]",
+    "rows": 10000,
+    "booked_summary": [
+      {
+        "currency": "INR",
+        "orders": 9502,
+        "revenue": "923925383.24"
+      }
+    ],
+    "row_differences": 0,
+    "reconciled": true
+  },
+  "spark": {
+    "groups": 900,
+    "booked_summary": [
+      {
+        "currency": "INR",
+        "orders": 9502,
+        "revenue": "923925383.24"
+      }
+    ],
+    "output": "../gcp-dataproc-local",
+    "scope": "Actual local execution of Dataproc-compatible PySpark job, not a cloud batch"
+  },
+  "dataform": {
+    "compiled_tables": 1,
+    "compiled_assertions": 4
+  },
+  "adk": {
+    "tool_call_passed": true
+  }
+}

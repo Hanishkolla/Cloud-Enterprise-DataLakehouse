@@ -1,0 +1,84 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "checks": [
+    {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "portfolio_tests"
+      ],
+      "exit_code": 0,
+      "seconds": 6.949,
+      "output": "...........................................                              [100%]\n43 passed in 4.58s\n"
+    },
+    {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "compileall",
+        "-q",
+        "backend",
+        "spark",
+        "lakehouse",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "seconds": 0.65,
+      "output": ""
+    },
+    {
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests",
+        "portfolio_tests"
+      ],
+      "exit_code": 4,
+      "seconds": 1.345,
+      "output": "ImportError while loading conftest '/mnt/data/recheck/enterprise-ai-lakehouse/tests/conftest.py'.\ntests/conftest.py:8: in <module>\n    from lakehouse import pipeline\nlakehouse/pipeline.py:8: in <module>\n    from . import bronze, delta_io, dimensions, gold, silver\nlakehouse/bronze.py:20: in <module>\n    import pyarrow as pa\nE   ModuleNotFoundError: No module named 'pyarrow'\n"
+    },
+    {
+      "command": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "build"
+      ],
+      "exit_code": 127,
+      "seconds": 0.094,
+      "output": "\n> lakehouse-portfolio@1.0.0 build\n> vite build\n\nsh: 1: vite: not found\n"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "config",
+        "--quiet"
+      ],
+      "exit_code": 127,
+      "seconds": 0,
+      "output": "[Errno 2] No such file or directory: 'docker'"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "--env-file",
+        "enterprise/enterprise.env",
+        "-f",
+        "enterprise/compose.yml",
+        "config",
+        "--quiet"
+      ],
+      "exit_code": 127,
+      "seconds": 0,
+      "output": "[Errno 2] No such file or directory: 'docker'"
+    }
+  ]
+}

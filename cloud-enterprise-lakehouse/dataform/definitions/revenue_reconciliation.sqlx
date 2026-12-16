@@ -1,0 +1,14 @@
+config { type: "assertion" }
+WITH source_totals AS (
+  SELECT currency, COUNT(*) AS orders, SUM(net_amount) AS revenue
+  FROM ${ref("fact_orders")}
+  WHERE NOT is_cancelled
+  GROUP BY currency
+), model_totals AS (
+  SELECT currency, SUM(booked_orders) AS orders, SUM(booked_revenue) AS revenue
+  FROM ${ref("daily_booked_sales")}
+  GROUP BY currency
+)
+SELECT COALESCE(s.currency, m.currency) AS currency
+FROM source_totals s FULL OUTER JOIN model_totals m USING(currency)
+WHERE s.orders IS DISTINCT FROM m.orders OR s.revenue IS DISTINCT FROM m.revenue

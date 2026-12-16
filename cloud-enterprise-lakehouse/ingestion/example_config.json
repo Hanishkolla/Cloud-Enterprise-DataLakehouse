@@ -1,0 +1,22 @@
+{
+  "ingestion": {
+    "bronze_dir": "data/bronze",
+    "state_db": "data/ingestion_state.sqlite3"
+  },
+  "sources": [
+    {
+      "name": "orders",
+      "kind": "csv",
+      "path": "datasets/smoke/orders.csv",
+      "primary_key": "order_id",
+      "required_columns": ["order_id", "customer_id", "product_id", "order_amount"]
+    },
+    {
+      "name": "customers",
+      "kind": "csv",
+      "path": "datasets/smoke/customers.csv",
+      "primary_key": "customer_id",
+      "required_columns": ["customer_id", "email"]
+    }
+  ]
+}

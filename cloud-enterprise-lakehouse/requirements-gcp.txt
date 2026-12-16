@@ -1,0 +1,10 @@
+# Install alongside the pinned core and cloud requirements (Python 3.12).
+pyiceberg[sql-sqlite,pyiceberg-core]==0.12.0
+google-cloud-pubsub==2.44.1
+google-cloud-datacatalog-lineage==0.7.1
+google-cloud-dataproc==5.35.0
+databricks-sql-connector==4.11.0
+snowflake-connector-python==5.4.0
+oracledb==26.2.0
+pyiceberg-core==0.10.1
+lkml==1.3.7

@@ -1,0 +1,38 @@
+name: lakehouse-portfolio
+type: Microsoft.App/containerApps
+location: REPLACE_REGION
+properties:
+  managedEnvironmentId: REPLACE_ENVIRONMENT_ID
+  configuration:
+    activeRevisionsMode: Single
+    ingress:
+      external: true
+      targetPort: 8000
+      allowInsecure: false
+    registries:
+      - server: REPLACE_ACR_SERVER
+        identity: REPLACE_UAMI_RESOURCE_ID
+    secrets:
+      - name: warehouse-dsn
+        keyVaultUrl: REPLACE_DSN_SECRET_URL
+        identity: REPLACE_UAMI_RESOURCE_ID
+      - name: engineer-token
+        keyVaultUrl: REPLACE_TOKEN_SECRET_URL
+        identity: REPLACE_UAMI_RESOURCE_ID
+  template:
+    containers:
+      - name: api
+        image: REPLACE_IMAGE_URI
+        resources: {cpu: 0.5, memory: 1Gi}
+        env:
+          - {name: APP_ENV, value: cloud}
+          - {name: COPILOT_DSN, secretRef: warehouse-dsn}
+          - {name: PORTFOLIO_ENGINEER_TOKEN, secretRef: engineer-token}
+        probes:
+          - type: Liveness
+            httpGet: {path: /health, port: 8000}
+    scale: {minReplicas: 0, maxReplicas: 2}
+identity:
+  type: UserAssigned
+  userAssignedIdentities:
+    REPLACE_UAMI_RESOURCE_ID: {}

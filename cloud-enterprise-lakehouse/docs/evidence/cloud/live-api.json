@@ -1,0 +1,14 @@
+{
+  "health": true,
+  "warehouse readiness": true,
+  "react assets served": true,
+  "unauthenticated denied": true,
+  "executive": 1,
+  "sales": 100,
+  "customers": 100,
+  "operations": 5,
+  "observability": 3,
+  "lineage": true,
+  "jobs": true,
+  "copilot": true
+}

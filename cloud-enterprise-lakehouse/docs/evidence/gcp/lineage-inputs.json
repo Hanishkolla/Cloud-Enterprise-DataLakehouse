@@ -1,0 +1,37 @@
+[
+  {
+    "file": "tables_daily_booked_sales.sql",
+    "dialect": "bigquery",
+    "source": "compiled Dataform graph"
+  },
+  {
+    "file": "assertions_reporting_daily_booked_sales_assertions_uniqueKey_0.sql",
+    "dialect": "bigquery",
+    "source": "compiled Dataform graph"
+  },
+  {
+    "file": "assertions_reporting_daily_booked_sales_assertions_rowConditions.sql",
+    "dialect": "bigquery",
+    "source": "compiled Dataform graph"
+  },
+  {
+    "file": "assertions_orders_quality.sql",
+    "dialect": "bigquery",
+    "source": "compiled Dataform graph"
+  },
+  {
+    "file": "assertions_revenue_reconciliation.sql",
+    "dialect": "bigquery",
+    "source": "compiled Dataform graph"
+  },
+  {
+    "file": "biglake_orders.sql",
+    "dialect": "bigquery",
+    "source": "cloud SQL template with placeholders"
+  },
+  {
+    "file": "reconcile_orders.sql",
+    "dialect": "bigquery",
+    "source": "cloud SQL template with placeholders"
+  }
+]

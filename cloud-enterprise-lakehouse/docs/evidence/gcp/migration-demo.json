@@ -1,0 +1,42 @@
+{
+  "scope": "Three actual SQLite-to-Parquet fixture migrations; vendor connectors require live accounts.",
+  "sources": {
+    "databricks": {
+      "source": "local synthetic SQLite fixture simulating canonical vendor export",
+      "rows": 10000,
+      "booked_summary": [
+        {
+          "currency": "INR",
+          "orders": 9502,
+          "revenue": "923925383.24"
+        }
+      ],
+      "local_reconciled": true
+    },
+    "snowflake": {
+      "source": "local synthetic SQLite fixture simulating canonical vendor export",
+      "rows": 10000,
+      "booked_summary": [
+        {
+          "currency": "INR",
+          "orders": 9502,
+          "revenue": "923925383.24"
+        }
+      ],
+      "local_reconciled": true
+    },
+    "oracle": {
+      "source": "local synthetic SQLite fixture simulating canonical vendor export",
+      "rows": 10000,
+      "booked_summary": [
+        {
+          "currency": "INR",
+          "orders": 9502,
+          "revenue": "923925383.24"
+        }
+      ],
+      "local_reconciled": true
+    }
+  },
+  "all_match": true
+}

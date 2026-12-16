@@ -1,0 +1,4 @@
+[2026-12-16T16:15:50.733+0530] {subprocess.py:106} INFO - }
+[2026-12-16T16:15:50.780+0530] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-12-16T16:15:50.792+0530] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-16T16:15:50.793+0530] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=lakehouse_daily, task_id=generate, run_id=__airflow_temporary_run_2026-12-16T10:45:50.388644+00:00__, execution_date=20261216T000000, start_date=, end_date=20261216T104550

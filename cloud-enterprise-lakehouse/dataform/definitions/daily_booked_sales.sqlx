@@ -1,0 +1,20 @@
+config {
+  type: "table",
+  description: "Daily booked order counts and net revenue, grouped by currency and UTC day.",
+  bigquery: {
+    partitionBy: "day",
+    clusterBy: ["currency"]
+  },
+  assertions: {
+    nonNull: ["day", "currency", "booked_orders", "booked_revenue"],
+    uniqueKey: ["day", "currency"],
+    rowConditions: ["booked_orders >= 0"]
+  }
+}
+SELECT DATE(order_timestamp, "UTC") AS day,
+       currency,
+       COUNT(*) AS booked_orders,
+       SUM(net_amount) AS booked_revenue
+FROM ${ref("fact_orders")}
+WHERE NOT is_cancelled
+GROUP BY day, currency

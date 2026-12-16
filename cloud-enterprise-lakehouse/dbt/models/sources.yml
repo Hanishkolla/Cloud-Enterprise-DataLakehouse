@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: gold
+    schema: gold
+    tables:
+      - name: fact_orders
+        columns:
+          - name: order_id
+            tests: [unique, not_null]
+      - name: fact_deliveries
+        columns:
+          - name: shipment_id
+            tests: [unique, not_null]

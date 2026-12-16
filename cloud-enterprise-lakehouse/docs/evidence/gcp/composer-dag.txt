@@ -1,0 +1,4 @@
+Airflow 2.10.5 import successful (no cloud execution)
+inspect_commit -> ['spark_batch']
+spark_batch -> ['bigquery_load']
+bigquery_load -> []

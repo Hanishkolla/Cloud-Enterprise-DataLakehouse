@@ -1,0 +1,8 @@
+dim_date 0
+dim_location 0
+dim_customers 0
+dim_products 0
+fact_orders 0
+fact_payments 0
+fact_deliveries 0
+fact_returns 0

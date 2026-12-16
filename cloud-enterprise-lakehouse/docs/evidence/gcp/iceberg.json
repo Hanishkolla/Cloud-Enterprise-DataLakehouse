@@ -1,0 +1,15 @@
+{
+  "delta_version": 0,
+  "iceberg_snapshot_id": 9164325843386196249,
+  "partition_spec": "[\n  1000: order_month: month(6)\n]",
+  "rows": 10000,
+  "booked_summary": [
+    {
+      "currency": "INR",
+      "orders": 9502,
+      "revenue": "923925383.24"
+    }
+  ],
+  "row_differences": 0,
+  "reconciled": true
+}

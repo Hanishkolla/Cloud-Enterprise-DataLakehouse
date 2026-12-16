@@ -1,0 +1,7 @@
+defaultProject: portfolio-example
+defaultDataset: reporting
+defaultLocation: US
+defaultAssertionDataset: reporting_assertions
+dataformCoreVersion: 3.0.0
+vars:
+  sourceDataset: gold

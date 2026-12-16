@@ -1,0 +1,56 @@
+PASS bronze_rows_fully_processed:customers - bronze=2000, silver_rows_in=2000
+PASS silver_row_accounting:customers - rows_in=2000 = rejected+superseded+applied=2000
+PASS silver_key_unique:customers - duplicate keys=0
+PASS bronze_rows_fully_processed:products - bronze=100, silver_rows_in=100
+PASS silver_row_accounting:products - rows_in=100 = rejected+superseded+applied=100
+PASS silver_key_unique:products - duplicate keys=0
+PASS bronze_rows_fully_processed:orders - bronze=10000, silver_rows_in=10000
+PASS silver_row_accounting:orders - rows_in=10000 = rejected+superseded+applied=10000
+PASS silver_key_unique:orders - duplicate keys=0
+PASS bronze_rows_fully_processed:payments - bronze=10000, silver_rows_in=10000
+PASS silver_row_accounting:payments - rows_in=10000 = rejected+superseded+applied=10000
+PASS silver_key_unique:payments - duplicate keys=0
+PASS bronze_rows_fully_processed:inventory - bronze=100, silver_rows_in=100
+PASS silver_row_accounting:inventory - rows_in=100 = rejected+superseded+applied=100
+PASS silver_key_unique:inventory - duplicate keys=0
+PASS bronze_rows_fully_processed:shipments - bronze=8811, silver_rows_in=8811
+PASS silver_row_accounting:shipments - rows_in=8811 = rejected+superseded+applied=8811
+PASS silver_key_unique:shipments - duplicate keys=0
+PASS bronze_rows_fully_processed:returns - bronze=645, silver_rows_in=645
+PASS silver_row_accounting:returns - rows_in=645 = rejected+superseded+applied=645
+PASS silver_key_unique:returns - duplicate keys=0
+PASS bronze_rows_fully_processed:reviews - bronze=2816, silver_rows_in=2816
+PASS silver_row_accounting:reviews - rows_in=2816 = rejected+superseded+applied=2816
+PASS silver_key_unique:reviews - duplicate keys=0
+PASS dim_customers:one_current_row_per_key - keys violating=0
+PASS dim_customers:every_key_has_current_row - keys without current=0
+PASS dim_customers:no_gaps_or_overlaps - broken intervals=0
+PASS dim_customers:surrogate_key_unique - duplicates=0
+PASS dim_products:one_current_row_per_key - keys violating=0
+PASS dim_products:every_key_has_current_row - keys without current=0
+PASS dim_products:no_gaps_or_overlaps - broken intervals=0
+PASS dim_products:surrogate_key_unique - duplicates=0
+PASS fact_orders:silver_equals_fact_plus_orphans - silver=10000, fact=10000, orphans=0
+PASS fact_orders:grain_unique - duplicate order_id=0
+PASS fact_orders:fk_integrity:customer_key - dangling=0
+PASS fact_orders:fk_integrity:product_key - dangling=0
+PASS fact_orders:fk_integrity:ship_location_key - dangling=0
+PASS fact_orders:fk_integrity:date_key - dangling=0
+PASS fact_payments:silver_equals_fact_plus_orphans - silver=10000, fact=10000, orphans=0
+PASS fact_payments:grain_unique - duplicate payment_id=0
+PASS fact_payments:fk_integrity:customer_key - dangling=0
+PASS fact_payments:fk_integrity:product_key - dangling=0
+PASS fact_payments:fk_integrity:date_key - dangling=0
+PASS fact_deliveries:silver_equals_fact_plus_orphans - silver=8811, fact=8811, orphans=0
+PASS fact_deliveries:grain_unique - duplicate shipment_id=0
+PASS fact_deliveries:fk_integrity:customer_key - dangling=0
+PASS fact_deliveries:fk_integrity:ship_location_key - dangling=0
+PASS fact_deliveries:fk_integrity:date_key - dangling=0
+PASS fact_returns:silver_equals_fact_plus_orphans - silver=645, fact=645, orphans=0
+PASS fact_returns:grain_unique - duplicate return_id=0
+PASS fact_returns:fk_integrity:customer_key - dangling=0
+PASS fact_returns:fk_integrity:product_key - dangling=0
+PASS fact_returns:fk_integrity:date_key - dangling=0
+PASS revenue_silver_equals_gold - silver=970902217.48, gold=970902217.48
+PASS payments_silver_equals_gold_plus_orphans - silver=970902217.48, gold=970902217.48, orphan=0
+55/55 checks passed

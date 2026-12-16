@@ -1,0 +1,47 @@
+name: Enterprise integration (manual)
+on:
+  workflow_dispatch:
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      LAKEHOUSE_ORDERS: 10000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Configure ephemeral credentials
+        run: python -m enterprise.configure
+      - name: Build and start infrastructure
+        run: |
+          docker compose --env-file enterprise/enterprise.env -f enterprise/compose.yml build worker api
+          docker compose --env-file enterprise/enterprise.env -f enterprise/compose.yml up -d postgres kafka
+      - name: Verify Airflow DAG and execute pipeline
+        run: |
+          docker compose --env-file enterprise/enterprise.env -f enterprise/compose.yml run --rm worker /opt/airflow/bin/airflow db migrate
+          docker compose --env-file enterprise/enterprise.env -f enterprise/compose.yml run --rm worker /opt/airflow/bin/airflow dags test lakehouse_daily 2026-12-16
+          docker compose --env-file enterprise/enterprise.env -f enterprise/compose.yml run --rm --no-deps worker cat /app/data/monitoring/acceptance.json > integration-evidence.json
+          python -c 'import json; assert all(json.load(open("integration-evidence.json"))["checks"].values())'
+      - name: Test live React and API
+        run: |
+          docker compose --env-file enterprise/enterprise.env -f enterprise/compose.yml up -d api
+          for attempt in $(seq 1 60); do
+            if curl -fsS http://localhost:8000/health; then break; fi
+            sleep 2
+          done
+          set -a
+          source enterprise/enterprise.env
+          set +a
+          python scripts/verify_live_api.py > api-evidence.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: enterprise-integration-evidence
+          path: |
+            integration-evidence.json
+            api-evidence.json
+      - name: Tear down ephemeral services
+        if: always()
+        run: docker compose --env-file enterprise/enterprise.env -f enterprise/compose.yml down -v

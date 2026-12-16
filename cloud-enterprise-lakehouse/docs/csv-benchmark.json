@@ -1,0 +1,11 @@
+{
+  "scope": "Python streaming CSV aggregation only",
+  "rows": 1000000,
+  "groups": 28,
+  "seconds": 1.484629678000033,
+  "rows_per_second": 673568.6446381127,
+  "input_bytes": 32890052,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "logical_cpus": 5
+}

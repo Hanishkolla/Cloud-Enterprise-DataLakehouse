@@ -1,0 +1,3 @@
+-r lakehouse/requirements.txt
+-r datasets/generator/requirements.txt
+-r requirements-m9-m12.txt

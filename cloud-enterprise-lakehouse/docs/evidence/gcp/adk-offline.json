@@ -1,0 +1,7 @@
+{
+  "mode": "offline_adk_tool_test",
+  "tools": [
+    "retrieve_evidence"
+  ],
+  "answer": "Evidence retrieved:\n[docs/FINAL_MULTICLOUD_RELEASE.md#8.1] | Metric | Verified result |\n|---|---:|\n| Source records | 34,472 |\n| Total orders | 10,000 |\n| Booked orders (non-cancelled) | 9,502 |\n| Booked revenue (INR) | 923,925,383.24 |\n| Spark/dbt/PostgreSQL day/currency groups | 900 |\n[docs/MULTI_CLOUD.md#23.1] Expected synthetic benchmark: 10,000 fact_orders; 9,502 non-cancelled orders; INR 923,925,383.24 booked revenue. Compare it with the exported manifest for your actual run. The resulting dataset supports GoogleSQL; for a reporting demonstration:\n```sql\nSELECT DATE(order_timestamp, 'UTC') AS day, currency,\n       COUNT(*) AS booked_orders, SUM(net_amount) AS booked_revenue\nFROM `YOUR_PROJECT.YOUR_DATASET.fact_orders`\nWHERE NOT is_cancelled\nGROUP BY day, currency\nORDER BY day, currency;\n```\nDo not claim that the BigQuery SDK contract unit tests establish live BigQuery query success. The GCS and BigQuery steps still require access to a real project.\n[docs/LAKEHOUSE.md#20.1] Example (DuckDB, reading Gold directly):\n```sql\nSELECT l.region, d.fiscal_year, count(*) AS orders, sum(f.net_amount) AS revenue\nFROM fact_orders f\nJOIN dim_location l ON l.location_key = f.ship_location_key\nJOIN dim_date d ON d.date_key = f.date_key\nWHERE NOT f.is_cancelled GROUP BY ALL ORDER BY revenue DESC;\n```"
+}

@@ -1,0 +1,7 @@
+{
+  "records": 100000,
+  "seconds": 3.011,
+  "python_traced_peak_bytes": 219253,
+  "output_bytes": 988907,
+  "scope": "local snapshot materialization, not live Kafka or Spark"
+}

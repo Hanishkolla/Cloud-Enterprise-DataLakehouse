@@ -1,0 +1,12 @@
+{
+  "groups": 900,
+  "booked_summary": [
+    {
+      "currency": "INR",
+      "orders": 9502,
+      "revenue": "923925383.24"
+    }
+  ],
+  "output": "../gcp-dataproc-local",
+  "scope": "Actual local execution of Dataproc-compatible PySpark job, not a cloud batch"
+}

@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "sales matches source": true,
+    "executive matches source": true,
+    "late counts bounded": true,
+    "observability counts nonnegative": true,
+    "spark daily totals equal PostgreSQL": true,
+    "dbt daily totals equal PostgreSQL": true
+  },
+  "daily_groups": 900,
+  "booked_orders": 9502,
+  "booked_revenue_by_currency": {
+    "INR": "923925383.24"
+  }
+}

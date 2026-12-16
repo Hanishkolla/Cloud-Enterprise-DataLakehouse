@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "source_provider": "cloudsql",
+  "source_view": "gold.fact_orders",
+  "rows": 10000,
+  "booked_summary": [
+    {
+      "currency": "INR",
+      "orders": 9502,
+      "revenue": "923925383.24"
+    }
+  ],
+  "parquet": {
+    "size": 209780,
+    "sha256": "0b7b92742466a2666f1b855acae75d879ddd12736edf2759a6b6e29057e72f73"
+  },
+  "local_reconciled": true,
+  "scope": "Actual local PostgreSQL 16 source using Cloud SQL/AlloyDB protocol adapter; not a managed cloud source."
+}

@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lakehouse-portfolio@1.0.0 build
+> vite build
+
+vite v6.3.5 building for production...
+transforming...
+✓ 23 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.33 kB │ gzip:  0.25 kB
+dist/assets/index-Cv1NHzLS.css    0.71 kB │ gzip:  0.40 kB
+dist/assets/index-dnTCAK3M.js   189.05 kB │ gzip: 59.75 kB
+✓ built in 792ms

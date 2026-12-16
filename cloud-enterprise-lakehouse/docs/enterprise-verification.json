@@ -1,0 +1,11 @@
+{
+  "portfolio_tests": {
+    "passed": 34,
+    "failed": 0,
+    "seconds": 4.85
+  },
+  "compose_yaml": "parsed",
+  "python_compile": "passed",
+  "integration": "not run: Docker unavailable, dependencies unavailable",
+  "cloud": "not deployed"
+}
